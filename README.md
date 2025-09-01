@@ -1,4 +1,4 @@
-# 👥 HR Analytics: Employee Satisfaction & Turnover Prediction / Аналитика HR: прогноз удовлетворённости и увольнений сотрудников
+# 👥 Employee Satisfaction & Turnover Prediction / Прогноз удовлетворённости и увольнений сотрудников
 
 ## Description / Описание
 **EN:**  
@@ -69,8 +69,8 @@ Includes full pipeline from preprocessing to SHAP-based interpretation and busin
 **EN:**  
 1. Clone the repo  
    ```bash
-   git clone https://github.com/7Stanislav/customer-satisfaction-turnover
-   cd customer-satisfaction-turnover
+   git clone https://github.com/7Stanislav/employee-satisfaction-turnover
+   cd employee-satisfaction-turnover
    ```
 2. Install dependencies  
    ```bash
@@ -81,8 +81,8 @@ Includes full pipeline from preprocessing to SHAP-based interpretation and busin
 **RU:**  
 1. Клонируйте репозиторий  
    ```bash
-   git clone https://github.com/7Stanislav/customer-satisfaction-turnover
-   cd customer-satisfaction-turnover
+   git clone https://github.com/7Stanislav/employee-satisfaction-turnover
+   cd employee-satisfaction-turnover
    ```
 2. Установите зависимости  
    ```bash
